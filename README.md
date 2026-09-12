@@ -29,10 +29,10 @@ python main.py --model_name indobenchmark/indobert-base-p1 \
 ## Citation
 If you use our resources, please cite:
 ```bash
-@inproceedings{material_comparison:27,
+@article{CSSDA,
     title     = "Conditional Semi-Supervised Data Augmentation for Low-Resource Spam Message Detection",
     author    = "Nuha, Ulin and Lin, Chih-Hsueh",
-    Journal   = "Neural Computing and Applications",
+    journal   = "Neural Computing and Applications",
     volume    = "",
     pages     = "",
     year      = "2026",
