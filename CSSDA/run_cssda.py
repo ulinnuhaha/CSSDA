@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # coding: utf-8
 """
-CSSDA: Cross-lingual Semi-Supervised Discriminative Analysis
+CSSDA: Conditional Semi-Supervised Data Augmentation for Low-Resource Spam Message Detection
 
 Architecture Overview:
   - Transformer (BERT/RoBERTa): Encodes input text into contextual embeddings.
