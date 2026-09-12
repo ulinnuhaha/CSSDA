@@ -30,11 +30,11 @@ python main.py --model_name indobenchmark/indobert-base-p1 \
 If you use our resources, please cite:
 ```bash
 @inproceedings{material_comparison:27,
-    title     = "Learning to Compare Material Properties Improves Multiple Downstream NLP Tasks in Materials Science",
-    author    = "Nuha, Ulin and Asahi, Ryoji and Sasaki, Yutaka",
-    booktitle = "",
-    month     = "",
-    year      = "2027",
-    address   = "",
-    publisher = "Association for Computational Linguistics",
+    title     = "Conditional Semi-Supervised Data Augmentation for Low-Resource Spam Message Detection",
+    author    = "Nuha, Ulin and Lin, Chih-Hsueh",
+    Journal   = "Neural Computing and Applications",
+    volume    = "",
+    pages     = "",
+    year      = "2026",
+    publisher = "Springer",
 }
