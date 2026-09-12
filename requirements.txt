@@ -1,0 +1,12 @@
+tensorflow-addons==0.20.0
+tensorflow==2.10.0
+pandas
+matplotlib
+numpy==1.23
+scikit-learn
+transformers==4.40.0
+googletrans==3.0.0
+datasets==1.18.4
+pyarrow==6.0.1
+imblearn
+googletrans==4.0.0rc1
