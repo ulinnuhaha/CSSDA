@@ -1,7 +1,7 @@
 # Conditional Semi-Supervised Data Augmentation for Low-Resource Spam Message Detection
 <div align="center">
   <a href="https://arxiv.org/pdf/2407.04990?">
-    <img src="https://img.shields.io/badge/Paper-*ACL-red" alt="Paper Link">
+    <img src="https://img.shields.io/badge/Paper-*NCAA-red" alt="Paper Link">
   </a>
 </div>
 This repository contains source code of Conditional Semi-Supervised Data Augmentation for Low-Resource Spam Message Detection Paper.
