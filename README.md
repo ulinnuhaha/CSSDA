@@ -40,4 +40,4 @@ If you use our resources, please cite:
 }
 
 ## License
-The software is licensed under Apache-2.0 license(https://www.apache.org/licenses/LICENSE-2.0)
+The software is licensed under [Apache-2.0 license](https://www.apache.org/licenses/LICENSE-2.0)
