@@ -38,6 +38,7 @@ If you use our resources, please cite:
     year      = "2026",
     publisher = "Springer",
 }
+```
 
 ## License
 The software is licensed under [Apache-2.0 license](https://www.apache.org/licenses/LICENSE-2.0)
