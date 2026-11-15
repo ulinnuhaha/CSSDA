@@ -12,6 +12,12 @@ Architecture Overview:
     samples from generator-produced fake ones, using an extra "fake" output class.
   - Label Embeddings (var_le): Learnable per-class embedding vectors used to
     condition the latent space for both labeled and unlabeled samples.
+
+Acknowledgement:
+This work was inspired by the GAN-BERT implementation by CRUX82.
+Original repository: https://github.com/crux82/ganbert-pytorch
+License: Apache License 2.0
+
 """
 
 import torch
