@@ -14,7 +14,7 @@ Architecture Overview:
     condition the latent space for both labeled and unlabeled samples.
 
 Acknowledgement:
-This work was inspired by the GAN-BERT implementation by CRUX82.
+This implementation was inspired by the GAN-BERT implementation by CRUX82.
 Original repository: https://github.com/crux82/ganbert-pytorch
 License: Apache License 2.0
 
